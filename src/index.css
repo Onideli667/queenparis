@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Queen Paris Palette - Luxury Gold/Brown Theme */
+    --background: 45 20% 98%;
+    --foreground: 30 80% 6%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 30 80% 6%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 80% 6%;
+
+    --primary: 42 45% 41%; /* #c09e4b - Gold */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 32 30% 36%; /* #845c34 - Brown */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 40 35% 65%; /* #cbb97b - Light Gold */
+    --muted-foreground: 30 40% 30%;
+
+    --accent: 60 45% 28%; /* #7c7c14 - Olive Gold */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 40 20% 85%;
+    --input: 40 20% 85%;
+    --ring: 42 45% 41%;
+
+    --radius: 0.5rem;
+
+    /* Additional Queen Paris colors */
+    --queen-dark: 30 80% 6%; /* #2e2008 - Dark Brown */
+    --queen-medium: 30 30% 27%; /* #5f4c23 - Medium Brown */
+    --queen-olive: 60 45% 17%; /* #3c3c1a - Dark Olive */
+    --queen-taupe: 40 15% 40%; /* #7c7454 - Taupe */
+    --queen-charcoal: 30 15% 16%; /* #3c3024 - Charcoal */
+    --queen-black: 0 0% 2%; /* #040404 - Almost Black */
+  }
+
+  .dark {
+    --background: 30 80% 6%;
+    --foreground: 45 20% 98%;
+
+    --card: 30 40% 12%;
+    --card-foreground: 45 20% 98%;
+
+    --popover: 30 40% 12%;
+    --popover-foreground: 45 20% 98%;
+
+    --primary: 42 45% 41%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 32 30% 36%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 30 20% 20%;
+    --muted-foreground: 40 35% 65%;
+
+    --accent: 60 45% 28%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 20% 20%;
+    --input: 30 20% 20%;
+    --ring: 42 45% 41%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
